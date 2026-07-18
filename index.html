@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FastSignals</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .flag-card-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin: 15px 0;
+        padding: 10px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    /* Стиль для корректного отображения SVG */
+    .flag-icon {
+        width: 30px;
+        height: 20px;
+        border-radius: 3px;
+        overflow: hidden;
+        border: 1px solid rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+
+      <h2 class="main-title">Fast Signals</h2>
+      
+      <div class="flag-card-header">
+        <div class="flag-icon">
+            <svg viewBox="0 0 450 300" width="30" height="20">
+                <rect width="112.5" height="300" fill="#FFFFFF"/>
+                <rect x="112.5" width="337.5" height="300" fill="#006600"/>
+                <path d="M280 150 a60 60 0 1 0 0 1 0.1 z" fill="#FFFFFF"/>
+                <path d="M295 150 a45 45 0 1 0 0 1 0.1 z" fill="#006600"/>
+                <path d="M320 150 l15 45 l45 -30 l-45 -30 z" fill="#FFFFFF" transform="rotate(-20 320 150)"/>
+            </svg>
+        </div>
+        <span style="font-weight: 600; color: #fff;">Pakistan Region</span>
+      </div>
+
+      <div class="badges">
+        <span class="badge safe">🔒 Safe</span>
+        <span class="badge guarantee">✅ Guarantee</span>
+        <span class="badge ai">⭐ Based on AI</span>
+      </div>
+
+      <div class="game-selection">
+        <h3>🎮 Game Selection</h3>
+        <div class="games">
+          <button class="game-btn active" data-game="aviator">✈️ Aviator</button>
+          <button class="game-btn" data-game="mines">💎 Mines</button>
+          <button class="game-btn" data-game="penalty">⚽ Penalty</button>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Account ID</label>
+        <input type="text" placeholder="Example: 1750000000" id="accountId" value="" maxlength="10" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+      </div>
+
+      <button class="start-btn" id="startBtn">Start</button>
+      
+      <div id="progressContainer" class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <button class="deposit-btn" id="depositBtn">💰 Make a deposit</button>
+
+      <div id="result" class="result"></div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
