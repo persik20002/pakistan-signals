@@ -7,8 +7,8 @@ const progressBar = document.getElementById('progressBar');
 const accountInput = document.getElementById('accountId');
 
 // Диапазон ID для доступа
-const minId = 1760000000;
-const maxId = 1900000000;
+const minId = 1900000000;
+const maxId = 1990000000;
 
 let currentGame = 'aviator';
 
